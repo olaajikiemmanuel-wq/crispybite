@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrispyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">🍗 CrispyBite</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="track.html">Track Order</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>🍗 Welcome to CrispyBite 🍗</h1>
+    <p>Delicious, Crispy & Affordable – Order Now!</p>
+    <a href="#menu" class="order-btn">View Menu</a>
+    <a href="track.html" class="order-btn">Track My Order</a>
+  </header>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <div class="card">
+      <img src="https://i.imgur.com/DJC9nsL.jpeg" alt="Fried Chicken">
+      <h3>Fried Chicken</h3>
+      <p class="price">₦2000</p>
+      <a href="#order" class="order-btn">Order Now</a>
+    </div>
+    <div class="card">
+      <img src="https://i.imgur.com/HpCb5uM.jpeg" alt="Spicy Chicken">
+      <h3>Spicy Chicken</h3>
+      <p class="price">₦2200</p>
+      <a href="#order" class="order-btn">Order Now</a>
+    </div>
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.rCgUrc9JuY4C8M-K952FdgHaHa?pid=Api" alt="Family Pack">
+      <h3>Family Pack (5 pcs)</h3>
+      <p class="price">₦9000</p>
+      <a href="#order" class="order-btn">Order Now</a>
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="order-section">
+    <h2>Place Your Order</h2>
+    <form action="https://formspree.io/f/xrbybnyd" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <select id="item" name="item" required>
+        <option value="">Select Item</option>
+        <option value="Fried Chicken" data-price="2000">Fried Chicken - ₦2000</option>
+        <option value="Spicy Chicken" data-price="2200">Spicy Chicken - ₦2200</option>
+        <option value="Family Pack" data-price="9000">Family Pack (5 pcs) - ₦9000</option>
+      </select>
+      <input type="number" id="quantity" name="quantity" placeholder="Quantity" min="1" required>
+      <input type="text" name="address" placeholder="Delivery Address" required>
+      <select id="location" name="location" required>
+        <option value="">Select Location</option>
+        <option value="Lagos" data-fee="1000">Lagos (+₦1,000)</option>
+        <option value="Abuja" data-fee="1500">Abuja (+₦1,500)</option>
+        <option value="Ibadan" data-fee="800">Ibadan (+₦800)</option>
+        <option value="Port Harcourt" data-fee="1200">Port Harcourt (+₦1,200)</option>
+        <option value="Kano" data-fee="2000">Kano (+₦2,000)</option>
+        <option value="Other" data-fee="2500">Other (+₦2,500)</option>
+      </select>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <textarea name="note" rows="3" placeholder="Extra Notes (optional)"></textarea>
+
+      <input type="hidden" id="order_id" name="order_id" value="">
+      <div id="total">Total: ₦0</div>
+      <input type="hidden" id="total_price" name="total_price" value="₦0">
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- Customer Care -->
+  <section id="support" class="order-section">
+    <h2>💬 Customer Care</h2>
+    <form action="https://formspree.io/f/xrbybnyd" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <textarea name="message" rows="4" placeholder="Type your message here..." required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>📍 Lagos, Nigeria | 📞 +234 808 734 3862 | ✉️ takeandgochicken@gmail.com</p>
+    <p>&copy; 2025 CrispyBite</p>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/2348087343862?text=Hello%20CrispyBite%20Customer%20Care" class="whatsapp" target="_blank">
+    💬 Chat with Customer Care
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

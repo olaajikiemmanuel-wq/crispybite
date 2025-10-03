@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Order - CrispyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">🍗 CrispyBite</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="track.html">Track Order</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Track Your Order</h1>
+    <p>Enter your Tracking ID below to check your order status.</p>
+  </header>
+
+  <section class="track-section">
+    <input type="text" id="trackingID" placeholder="Enter Tracking ID (e.g., CB123456789)">
+    <button onclick="trackOrder()">Check Status</button>
+    <div id="result"></div>
+  </section>
+
+  <footer>
+    <p>📍 Lagos, Nigeria | 📞 +234 808 734 3862 | ✉️ takeandgochicken@gmail.com</p>
+    <p>&copy; 2025 CrispyBite</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

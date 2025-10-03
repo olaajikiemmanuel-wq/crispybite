@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - CrispyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">🍗 CrispyBite</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="track.html">Track Order</a></li>
+    </ul>
+  </nav>
+
+  <header><h1>Contact Us</h1></header>
+
+  <section class="order-section">
+    <form action="https://formspree.io/f/xrbybnyd" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>📍 Lagos, Nigeria | 📞 +234 808 734 3862 | ✉️ takeandgochicken@gmail.com</p>
+    <p>&copy; 2025 CrispyBite</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
